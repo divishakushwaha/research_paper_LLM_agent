@@ -231,3 +231,13 @@ blockquote {
     font-size: 14px;
     color: #2b221e;
 }
+
+.demo-button {
+    margin: 0 8px 8px 0;
+    padding: 8px 14px;
+    background: #fff;
+    color: #735744;
+    border: 1px solid #8c6d58;
+    border-radius: 999px;
+    cursor: pointer;
+}

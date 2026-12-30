@@ -60,10 +60,15 @@ def _s2_headers():
     return {"x-api-key": key} if key else None
 
 
+def _with_key(url: str, params: dict) -> dict:
+    key = os.environ.get("OPENALEX_API_KEY")
+    return {**params, "api_key": key} if key and url.startswith(OPENALEX_API) else params
+
+
 def safe_get(url: str, params: dict, max_retries: int = 1, headers=None):
     for attempt in range(max_retries + 1):
         try:
-            response = requests.get(url, params=params, headers=headers, timeout=8)
+            response = requests.get(url, params=_with_key(url, params), headers=headers, timeout=8)
             if response.status_code == 429:
                 if attempt < max_retries:
                     time.sleep(4)
@@ -750,15 +755,18 @@ def run_smart_search_and_store(user_input: str, progress=_noop):
     return {"exact_paper": None, "similar_papers": run_search_and_store(user_input, progress)}
 
 
-def query_papers(question: str, n_results: int = 30) -> str:
+def query_papers(question: str, titles: list = None) -> str:
     collection = get_collection()
     available = collection.count()
     if available == 0:
         return "No papers are loaded yet (the server may have restarted). Run a search first."
 
-    hits = collection.query(query_texts=[question], n_results=min(available, 100))
-    documents = hits["documents"][0]
-    metadatas = hits["metadatas"][0]
+    # The set is small, so send every chunk for the papers being asked about.
+    where = {"title": {"$in": titles}} if titles else None
+    hits = collection.get(where=where)
+    documents, metadatas = hits["documents"], hits["metadatas"]
+    if not documents:
+        return "Those papers are no longer loaded on the server. Run the search again."
 
     papers = {}
     for doc, meta in zip(documents, metadatas):
@@ -797,7 +805,7 @@ def diagnose_services() -> dict:
         ).raise_for_status()
 
     def chk_oa():
-        requests.get(OPENALEX_API, params={"search": "attention is all you need", "per_page": 1},
+        requests.get(OPENALEX_API, params=_with_key(OPENALEX_API, {"search": "attention is all you need", "per_page": 1}),
                      timeout=8).raise_for_status()
 
     def chk_cr():

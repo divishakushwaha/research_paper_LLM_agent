@@ -14,6 +14,7 @@ const askButton = document.getElementById("ask-button");
 const answerBox = document.getElementById("answer-box");
 
 let pollInterval = null;
+let shownTitles = [];
 
 function credibilityBadge(score) {
     if (score >= 7) return { label: "High Credibility", color: "green" };
@@ -124,10 +125,10 @@ async function performSearch() {
                     clearStatus();
                     searchButton.disabled = false;
                     displayResults(jobStatus.result);
-                } else if (jobStatus.status === "failed") {
+                } else if (jobStatus.status === "error") {
                     clearInterval(pollInterval);
                     searchButton.disabled = false;
-                    showStatus(`Error: ${jobStatus.error || "Search failed."}`, "error");
+                    showStatus(`Error: ${jobStatus.detail || "Search failed."}`, "error");
                 }
             } catch (err) {
                 clearInterval(pollInterval);
@@ -143,6 +144,11 @@ async function performSearch() {
 }
 
 function displayResults(result) {
+    shownTitles = [result.exact_paper, ...(result.similar_papers || [])]
+        .filter(Boolean).map(p => p.title);
+    exactMatchSection.classList.add("hidden");
+    resultsSection.classList.add("hidden");
+    answerBox.textContent = "";
     if (result.exact_paper) {
         exactMatchCard.innerHTML = renderPaperCard(result.exact_paper, null);
         exactMatchSection.classList.remove("hidden");
@@ -175,7 +181,7 @@ async function performAsk() {
         const response = await fetch(`${API_BASE}/ask`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ question: question }),
+            body: JSON.stringify({ question: question, titles: shownTitles }),
         });
 
         if (!response.ok) {
@@ -196,3 +202,26 @@ searchButton.addEventListener("click", performSearch);
 searchInput.addEventListener("keydown", (e) => { if (e.key === "Enter") performSearch(); });
 askButton.addEventListener("click", performAsk);
 questionInput.addEventListener("keydown", (e) => { if (e.key === "Enter") performAsk(); });
+
+async function loadDemos() {
+    try {
+        const demos = await (await fetch("demo/index.json")).json();
+        for (const demo of demos) {
+            const button = document.createElement("button");
+            button.className = "demo-button";
+            button.textContent = demo.query;
+            button.addEventListener("click", async () => {
+                if (pollInterval) clearInterval(pollInterval);
+                searchButton.disabled = false;
+                const saved = await (await fetch(`demo/${demo.file}`)).json();
+                showStatus(`Saved results from ${saved.saved_on}`, "loading");
+                displayResults(saved.result);
+            });
+            document.getElementById("demo-buttons").appendChild(button);
+        }
+        if (demos.length) document.getElementById("demo-bar").classList.remove("hidden");
+    } catch (err) {
+        console.warn("No saved searches found", err);
+    }
+}
+loadDemos();

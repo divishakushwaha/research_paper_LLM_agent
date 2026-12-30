@@ -1,14 +1,18 @@
 import os
+import json
+import glob
 import uuid
 from fastapi import FastAPI, HTTPException, BackgroundTasks
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from pipe import (
     run_smart_search_and_store,
     query_papers,
     diagnose_services,
+    store_summaries,
     call_with_timeout,
 )
 
@@ -30,6 +34,7 @@ class SearchRequest(BaseModel):
 
 class AskRequest(BaseModel):
     question: str
+    titles: list[str] = []
 
 
 def run_search_job(job_id: str, query: str):
@@ -70,7 +75,7 @@ def ask(request: AskRequest):
     if not request.question.strip():
         raise HTTPException(status_code=400, detail="Question cannot be empty.")
     try:
-        return {"answer": query_papers(request.question)}
+        return {"answer": query_papers(request.question, request.titles)}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
@@ -81,9 +86,23 @@ def diagnose():
 FRONTEND_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
+DEMO_DIR = os.path.join(FRONTEND_DIR, "demo")
+os.makedirs(DEMO_DIR, exist_ok=True)
+app.mount("/demo", StaticFiles(directory=DEMO_DIR), name="demo")
+
+# Reload saved papers on every start, so demo Q&A survives restarts.
+for path in glob.glob(os.path.join(DEMO_DIR, "*.json")):
+    if path.endswith("index.json"):
+        continue
+    with open(path, encoding="utf-8") as f:
+        saved = json.load(f)["result"]
+    exact = [saved["exact_paper"]] if saved["exact_paper"] else []
+    store_summaries(exact + saved["similar_papers"])
+
+
 @app.get("/")
 def serve_frontend():
-    return FileResponse(os.path.join(FRONTEND_DIR, "h.html"))
+    return FileResponse(os.path.join(FRONTEND_DIR, "index.html"))
 
 
 @app.get("/c.css")

@@ -1,4 +1,4 @@
-const API_BASE = "";
+const API_BASE = "https://research-agent-8hw7.onrender.com";
 
 const searchInput = document.getElementById("search-input");
 const searchButton = document.getElementById("search-button");

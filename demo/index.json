@@ -1,0 +1,14 @@
+[
+  {
+    "query": "sign language recognition",
+    "file": "sign-language-recognition.json"
+  },
+  {
+    "query": "medical image segmentation",
+    "file": "medical-image-segmentation.json"
+  },
+  {
+    "query": "retrieval augmented generation",
+    "file": "retrieval-augmented-generation.json"
+  }
+]

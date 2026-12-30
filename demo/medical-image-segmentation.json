@@ -1,0 +1,158 @@
+{
+  "saved_on": "2026-12-30",
+  "result": {
+    "exact_paper": null,
+    "similar_papers": [
+      {
+        "id": "2307.15872v1",
+        "title": "Cross-dimensional transfer learning in medical image segmentation with deep learning",
+        "abstract": "Over the last decade, convolutional neural networks have emerged and advanced the state-of-the-art in various image analysis and computer vision applications. The performance of 2D image classification networks is constantly improving and being trained on databases made of millions of natural images. However, progress in medical image analysis has been hindered by limited annotated data and acquisition constraints. These limitations are even more pronounced given the volumetry of medical imaging data. In this paper, we introduce an efficient way to transfer the efficiency of a 2D classification network trained on natural images to 2D, 3D uni- and multi-modal medical image segmentation applications. In this direction, we designed novel architectures based on two key principles: weight transfer by embedding a 2D pre-trained encoder into a higher dimensional U-Net, and dimensional transfer by expanding a 2D segmentation network into a higher dimension one. The proposed networks were tested on benchmarks comprising different modalities: MR, CT, and ultrasound images. Our 2D network ranked first on the CAMUS challenge dedicated to echo-cardiographic data segmentation and surpassed the state-of-the-art. Regarding 2D/3D MR and CT abdominal images from the CHAOS challenge, our approach largely outperformed the other 2D-based methods described in the challenge paper on Dice, RAVD, ASSD, and MSSD scores and ranked third on the online evaluation platform. Our 3D network applied to the BraTS 2022 competition also achieved promising results, reaching an average Dice score of 91.69% (91.22%) for the whole tumor, 83.23% (84.77%) for the tumor core, and 81.75% (83.88%) for enhanced tumor using the approach based on weight (dimensional) transfer. Experimental and qualitative results illustrate the effectiveness of our methods for multi-dimensional medical image segmentation.",
+        "url": "http://arxiv.org/abs/2307.15872v1",
+        "published": "2023-07-29",
+        "relevance_score": 10,
+        "match_reason": "The paper directly addresses medical image segmentation, proposing novel 2D\u2011to\u20113D transfer learning architectures and demonstrating state\u2011of\u2011the\u2011art results on multiple medical segmentation benchmarks.",
+        "citation_count": 73,
+        "venue": "Medical Image Analysis",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 24.3/year (73 citations over 3 years) -> base score 10"
+        ],
+        "sources_found": 1,
+        "summary": {
+          "problem": "Progress in medical image analysis has been hindered by limited annotated data and acquisition constraints, especially given the volumetry of medical imaging data.",
+          "method": "The authors introduce novel architectures that transfer a 2D pre\u2011trained classification encoder into higher\u2011dimensional U\u2011Nets (weight transfer) and expand a 2D segmentation network into higher dimensions (dimensional transfer) to enable efficient 2D, 3D uni\u2011 and multi\u2011modal medical image segmentation.",
+          "dataset": "Benchmarks comprising MR, CT, and ultrasound images, specifically the CAMUS echo\u2011cardiographic challenge, the CHAOS abdominal MR/CT challenge, and the BraTS 2022 brain tumor competition.",
+          "result": "The proposed 2D network ranked first on the CAMUS challenge, outperformed other 2D\u2011based methods on the CHAOS challenge, and the 3D network achieved high Dice scores (e.g., 91.69% for whole tumor) on BraTS 2022, demonstrating the effectiveness of the transfer approaches.",
+          "limitations": "The approach relies on pre\u2011trained natural\u2011image encoders, which may limit its adaptability to modalities with substantially different visual characteristics and may not generalize beyond the evaluated benchmarks.",
+          "supporting_quotes": [
+            "However, progress in medical image analysis has been hindered by limited annotated data and acquisition constraints.",
+            "In this direction, we designed novel architectures based on two key principles: weight transfer by embedding a 2D pre-trained encoder into a higher dimensional U-Net, and dimensional transfer by expanding a 2D segmentation network into a higher dimension one.",
+            "Our 2D network ranked first on the CAMUS challenge dedicated to echo-cardiographic data segmentation and surpassed the state-of-the-art."
+          ]
+        }
+      },
+      {
+        "id": "2406.17608v2",
+        "title": "Test-time generative augmentation for medical image segmentation",
+        "abstract": "Medical image segmentation is critical for clinical diagnosis, treatment planning, and monitoring, yet segmentation models often struggle with uncertainties stemming from occlusions, ambiguous boundaries, and variations in imaging devices. Traditional test-time augmentation (TTA) techniques typically rely on predefined geometric and photometric transformations, limiting their adaptability and effectiveness in complex medical scenarios. In this study, we introduced Test-Time Generative Augmentation (TTGA), a novel augmentation strategy specifically tailored for medical image segmentation at inference time. Different from conventional augmentation strategies that suffer from excessive randomness or limited flexibility, TTGA leverages a domain-fine-tuned generative model to produce contextually relevant and diverse augmentations tailored to the characteristics of each test image. Built upon diffusion model inversion, a masked null-text inversion method is proposed to enable region-specific augmentations during sampling. Furthermore, a dual denoising pathway is designed to balance precise identity preservation with controlled variability. We demonstrate the efficacy of our TTGA through extensive experiments across three distinct segmentation tasks spanning nine datasets. Our results consistently demonstrate that TTGA not only improves segmentation accuracy (with DSC gains ranging from 0.1% to 2.3% over the baseline) but also offers pixel-wise error estimation (with DSC gains ranging from 1.1% to 29.0% over the baseline). The source code and demonstration are available at: https://github.com/maxiao0234/TTGA.",
+        "url": "http://arxiv.org/abs/2406.17608v2",
+        "published": "2024-06-25",
+        "relevance_score": 9,
+        "match_reason": "The paper directly addresses medical image segmentation by proposing a test-time generative augmentation method that improves segmentation accuracy and provides error estimation, focusing on medical imaging datasets and tasks.",
+        "citation_count": 25,
+        "venue": "Medical Image Analysis",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 25.0/year (25 citations over 1 years) -> base score 10",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Segmentation models often struggle with uncertainties stemming from occlusions, ambiguous boundaries, and variations in imaging devices.",
+          "method": "The paper proposes Test-Time Generative Augmentation (TTGA), which leverages a domain-fine-tuned generative diffusion model with masked null-text inversion and a dual denoising pathway to create contextually relevant, region-specific augmentations at inference time.",
+          "dataset": "nine datasets across three distinct segmentation tasks (as reported in the abstract).",
+          "result": "TTGA consistently improves segmentation accuracy, achieving DSC gains of 0.1% to 2.3% over the baseline and pixel-wise error estimation gains of 1.1% to 29.0% over the baseline.",
+          "limitations": "The approach may be limited by the computational cost of diffusion model inversion and the requirement for domain-specific fine-tuning of the generative model.",
+          "supporting_quotes": [
+            "Medical image segmentation is critical for clinical diagnosis, treatment planning, and monitoring, yet segmentation models often struggle with uncertainties stemming from occlusions, ambiguous boundaries, and variations in imaging devices.",
+            "In this study, we introduced Test-Time Generative Augmentation (TTGA), a novel augmentation strategy specifically tailored for medical image segmentation at inference time.",
+            "Our results consistently demonstrate that TTGA not only improves segmentation accuracy (with DSC gains ranging from 0.1% to 2.3% over the baseline) but also offers pixel-wise error estimation (with DSC gains ranging from 1.1% to 29.0% over the baseline)."
+          ]
+        }
+      },
+      {
+        "id": "2004.04668v4",
+        "title": "Test-Time Adaptable Neural Networks for Robust Medical Image Segmentation",
+        "abstract": "Convolutional Neural Networks (CNNs) work very well for supervised learning problems when the training dataset is representative of the variations expected to be encountered at test time. In medical image segmentation, this premise is violated when there is a mismatch between training and test images in terms of their acquisition details, such as the scanner model or the protocol. Remarkable performance degradation of CNNs in this scenario is well documented in the literature. To address this problem, we design the segmentation CNN as a concatenation of two sub-networks: a relatively shallow image normalization CNN, followed by a deep CNN that segments the normalized image. We train both these sub-networks using a training dataset, consisting of annotated images from a particular scanner and protocol setting. Now, at test time, we adapt the image normalization sub-network for \\emph{each test image}, guided by an implicit prior on the predicted segmentation labels. We employ an independently trained denoising autoencoder (DAE) in order to model such an implicit prior on plausible anatomical segmentation labels. We validate the proposed idea on multi-center Magnetic Resonance imaging datasets of three anatomies: brain, heart and prostate. The proposed test-time adaptation consistently provides performance improvement, demonstrating the promise and generality of the approach. Being agnostic to the architecture of the deep CNN, the second sub-network, the proposed design can be utilized with any segmentation network to increase robustness to variations in imaging scanners and protocols. Our code is available at: \\url{https://github.com/neerakara/test-time-adaptable-neural-networks-for-domain-generalization}.",
+        "url": "http://arxiv.org/abs/2004.04668v4",
+        "published": "2020-04-09",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles medical image segmentation by proposing a test\u2011time adaptable CNN architecture that improves robustness across scanner and protocol variations, which aligns closely with the research topic.",
+        "citation_count": 246,
+        "venue": "Medical Image Anal.",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 41.0/year (246 citations over 6 years) -> base score 10",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 3/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 3,
+        "summary": {
+          "problem": "Medical image segmentation suffers from performance degradation when there is a mismatch between training and test images due to differences in scanner models or acquisition protocols.",
+          "method": "The authors construct a segmentation CNN composed of a shallow image normalization sub-network followed by a deep segmentation sub-network, and at test time they adapt the normalization sub-network for each image using an implicit prior modeled by a separately trained denoising autoencoder.",
+          "dataset": "multi-center Magnetic Resonance imaging datasets of three anatomies: brain, heart and prostate",
+          "result": "Test-time adaptation consistently improves segmentation performance across the evaluated datasets.",
+          "limitations": "The approach relies on a separately trained denoising autoencoder and per-image adaptation, which may increase computational overhead and require additional training data for the prior model.",
+          "supporting_quotes": [
+            "In medical image segmentation, this premise is violated when there is a mismatch between training and test images in terms of their acquisition details, such as the scanner model or the protocol.",
+            "To address this problem, we design the segmentation CNN as a concatenation of two sub-networks: a relatively shallow image normalization CNN, followed by a deep CNN that segments the normalized image.",
+            "The proposed test-time adaptation consistently provides performance improvement, demonstrating the promise and generality of the approach."
+          ]
+        }
+      },
+      {
+        "id": "2612.08185v1",
+        "title": "When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation",
+        "abstract": "Contrast-enhanced knowledge distillation promises to transform medical diagnostics and reveal promising approaches for tumor segmentation on non-contrast medical images. However, existing methods related to contrast-enhanced knowledge distillation still make it hard to distill reliable contrast-enhanced knowledge for tumor segmentation due to the limitations of (1) unable to quantify uncertainty information for reliable contrast-enhanced and non-contrast knowledge modeling, which leads to an over-confidence cross-domain adaptation for transferring contrast-enhanced knowledge; (2) using vision information only ignores rich semantic features in medical language, which make it hard to model complex tumor enhancement feature. In this study, we propose an evidence-guided and tumor-aware knowledge distillation (EGTA-KD) for transferring contrast-enhanced domain knowledge to non-contrast domain knowledge. Specifically, to achieve tumor-awareness by embedding semantic features from text, the tumor-aware cross-modal synchronizer (TACMS) is proposed to calculate tumor score maps for matching pixel wise image and text features. To achieve reliable cross-domain modeling for transferring contrast-enhanced knowledge, the innovative uncertainty-quantified evidence unit (UQEU) parameterizes the probability distribution within subjective logic to gather reliable evidence of contrast-enhanced knowledge while quantifying the uncertainty of prediction. Lastly, newly designed dual-level knowledge distillation (DLKD) minimizes tumor score map errors and matches evidence distribution for uncertainty-aware contrast-enhanced knowledge distillation. Extensive experiments of tumor segmentation on non-contrast medical images are performed using multi-modality datasets (brain MRI, liver MRI, and kidney CT). Experimental results demonstrate the proposed EGTA-KD outperforms other state-of-the-art methods.",
+        "url": "http://arxiv.org/abs/2612.08185v1",
+        "published": "2026-12-04",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles medical image segmentation by proposing a contrast-enhanced knowledge distillation framework to improve tumor segmentation on non\u2011contrast MRI/CT scans, aligning closely with the research topic.",
+        "citation_count": 10,
+        "venue": "Medical Image Analysis",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 10.0/year (10 citations over 1 years) -> base score 8",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Existing contrast-enhanced knowledge distillation methods cannot quantify uncertainty and ignore rich semantic features from medical language, making it hard to distill reliable contrast-enhanced knowledge for tumor segmentation.",
+          "method": "The paper introduces EGTA-KD, which combines a tumor-aware cross-modal synchronizer (TACMS) to align image and text features, an uncertainty-quantified evidence unit (UQEU) that models evidence and uncertainty via subjective logic, and a dual-level knowledge distillation (DLKD) that minimizes tumor score map errors and matches evidence distributions.",
+          "dataset": "brain MRI, liver MRI, and kidney CT",
+          "result": "Experimental results demonstrate that EGTA-KD outperforms other state-of-the-art methods on non-contrast tumor segmentation across the evaluated datasets.",
+          "limitations": "The approach relies on the availability of paired contrast-enhanced and non-contrast images together with textual annotations, which may limit its applicability to datasets lacking such multimodal information.",
+          "supporting_quotes": [
+            "However, existing methods related to contrast-enhanced knowledge distillation still make it hard to distill reliable contrast-enhanced knowledge for tumor segmentation due to the limitations of (1) unable to quantify uncertainty information for reliable contrast-enhanced and non-contrast knowledge modeling, which leads to an over-confidence cross-domain adaptation for transferring contrast-enhanced knowledge; (2) using vision information only ignores rich semantic features in medical language, which make it hard to model complex tumor enhancement feature.",
+            "Specifically, to achieve tumor-awareness by embedding semantic features from text, the tumor-aware cross-modal synchronizer (TACMS) is proposed to calculate tumor score maps for matching pixel wise image and text features.",
+            "Experimental results demonstrate the proposed EGTA-KD outperforms other state-of-the-art methods."
+          ]
+        }
+      },
+      {
+        "id": "1808.05205v1",
+        "title": "Building medical image classifiers with very limited data using segmentation networks",
+        "abstract": "Deep learning has shown promising results in medical image analysis, however, the lack of very large annotated datasets confines its full potential. Although transfer learning with ImageNet pre-trained classification models can alleviate the problem, constrained image sizes and model complexities can lead to unnecessary increase in computational cost and decrease in performance. As many common morphological features are usually shared by different classification tasks of an organ, it is greatly beneficial if we can extract such features to improve classification with limited samples. Therefore, inspired by the idea of curriculum learning, we propose a strategy for building medical image classifiers using features from segmentation networks. By using a segmentation network pre-trained on similar data as the classification task, the machine can first learn the simpler shape and structural concepts before tackling the actual classification problem which usually involves more complicated concepts. Using our proposed framework on a 3D three-class brain tumor type classification problem, we achieved 82% accuracy on 191 testing samples with 91 training samples. When applying to a 2D nine-class cardiac semantic level classification problem, we achieved 86% accuracy on 263 testing samples with 108 training samples. Comparisons with ImageNet pre-trained classifiers and classifiers trained from scratch are presented.",
+        "url": "http://arxiv.org/abs/1808.05205v1",
+        "published": "2018-08-15",
+        "relevance_score": 6,
+        "match_reason": "The paper leverages pre\u2011trained segmentation networks to extract shape and structural features for classification, directly involving segmentation models, but the primary contribution is a classification framework rather than advancing segmentation methods themselves.",
+        "citation_count": 84,
+        "venue": "Medical Image Analysis",
+        "credibility_score": 9,
+        "credibility_reasons": [
+          "Citation velocity: 10.5/year (84 citations over 8 years) -> base score 8",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "The paper addresses the problem of limited annotated medical imaging data, which restricts deep learning performance and makes transfer learning from ImageNet suboptimal due to constrained image sizes and model complexities.",
+          "method": "The authors propose a curriculum\u2011learning inspired strategy that leverages features from a segmentation network pre\u2011trained on similar data, allowing the model to first learn simple shape and structural concepts before tackling the more complex classification task.",
+          "dataset": "A 3D three\u2011class brain tumor classification dataset (91 training, 191 testing samples) and a 2D nine\u2011class cardiac semantic level classification dataset (108 training, 263 testing samples).",
+          "result": "The proposed framework achieved 82% accuracy on the brain tumor task and 86% accuracy on the cardiac classification task, outperforming ImageNet\u2011pre\u2011trained and from\u2011scratch classifiers.",
+          "limitations": "The approach is evaluated only on two specific medical imaging tasks with relatively small training sets, so its generalizability to other modalities or larger-scale problems remains uncertain.",
+          "supporting_quotes": [
+            "Deep learning has shown promising results in medical image analysis, however, the lack of very large annotated datasets confines its full potential.",
+            "Therefore, inspired by the idea of curriculum learning, we propose a strategy for building medical image classifiers using features from segmentation networks.",
+            "Using our proposed framework on a 3D three-class brain tumor type classification problem, we achieved 82% accuracy on 191 testing samples with 91 training samples."
+          ]
+        }
+      }
+    ]
+  }
+}

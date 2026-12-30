@@ -1,0 +1,161 @@
+{
+  "saved_on": "2026-12-30",
+  "result": {
+    "exact_paper": null,
+    "similar_papers": [
+      {
+        "id": "2506.06962v3",
+        "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+        "abstract": "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm that enhances image generation by autoregressively incorporating knearest neighbor retrievals at the patch level. Unlike prior methods that perform a single, static retrieval before generation and condition the entire generation on fixed reference images, AR-RAG performs context-aware retrievals at each generation step, using prior-generated patches as queries to retrieve and incorporate the most relevant patch-level visual references, enabling the model to respond to evolving generation needs while avoiding limitations (e.g., over-copying, stylistic bias, etc.) prevalent in existing methods. To realize AR-RAG, we propose two parallel frameworks: (1) Distribution-Augmentation in Decoding (DAiD), a training-free plug-and-use decoding strategy that directly merges the distribution of model-predicted patches with the distribution of retrieved patches, and (2) Feature-Augmentation in Decoding (FAiD), a parameter-efficient fine-tuning method that progressively smooths the features of retrieved patches via multi-scale convolution operations and leverages them to augment the image generation process. We validate the effectiveness of AR-RAG on widely adopted benchmarks, including Midjourney-30K, GenEval and DPG-Bench, demonstrating significant performance gains over state-of-the-art image generation models.",
+        "url": "http://arxiv.org/abs/2506.06962v3",
+        "published": "2025-06-08",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles retrieval-augmented generation by introducing an autoregressive retrieval mechanism that fetches patch-level visual references during image generation, aligning closely with the retrieval augmented generation paradigm.",
+        "citation_count": 16,
+        "venue": "neural information processing systems",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 16.0/year (16 citations over 1 years) -> base score 8",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet"
+        ],
+        "sources_found": 1,
+        "summary": {
+          "problem": "Existing image generation approaches rely on a single, static retrieval before generation, which limits adaptability and leads to issues such as over\u2011copying and stylistic bias.",
+          "method": "The paper proposes Autoregressive Retrieval Augmentation (AR\u2011RAG), which performs patch\u2011level nearest\u2011neighbor retrievals autoregressively at each generation step, using two frameworks\u2014Distribution\u2011Augmentation in Decoding (DAiD) and Feature\u2011Augmentation in Decoding (FAiD)\u2014to merge or smooth retrieved patch information with the model\u2019s predictions.",
+          "dataset": "Midjourney-30K, GenEval, DPG-Bench",
+          "result": "AR\u2011RAG achieves significant performance gains over state\u2011of\u2011the\u2011art image generation models on these benchmarks.",
+          "limitations": "The approach may incur higher computational cost due to per\u2011step retrieval and reliance on a large external patch database.",
+          "supporting_quotes": [
+            "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm that enhances image generation by autoregressively incorporating knearest neighbor retrievals at the patch level.",
+            "Unlike prior methods that perform a single, static retrieval before generation and condition the entire generation on fixed reference images, AR-RAG performs context-aware retrievals at each generation step, using prior-generated patches as queries to retrieve and incorporate the most relevant patch-level visual references, enabling the model to respond to evolving generation needs while avoiding limitations (e.g., over-copying, stylistic bias, etc.) prevalent in existing methods.",
+            "We validate the effectiveness of AR-RAG on widely adopted benchmarks, including Midjourney-30K, GenEval and DPG-Bench, demonstrating significant performance gains over state-of-the-art image generation models."
+          ]
+        }
+      },
+      {
+        "id": "2411.18583v1",
+        "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+        "abstract": "This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-augmented generation (RAG) with a Large Language Model (LLM). The ever-increasing number of research articles provides a huge challenge for manual literature review. It has resulted in an increased demand for automation. Developing a system capable of automatically generating the literature reviews from only the PDF files as input is the primary objective of this research work. The effectiveness of several Natural Language Processing (NLP) strategies, such as the frequency-based method (spaCy), the transformer model (Simple T5), and retrieval-augmented generation (RAG) with Large Language Model (GPT-3.5-turbo), is evaluated to meet the primary objective. The SciTLDR dataset is chosen for this research experiment and three distinct techniques are utilized to implement three different systems for auto-generating the literature reviews. The ROUGE scores are used for the evaluation of all three systems. Based on the evaluation, the Large Language Model GPT-3.5-turbo achieved the highest ROUGE-1 score, 0.364. The transformer model comes in second place and spaCy is at the last position. Finally, a graphical user interface is created for the best system based on the large language model.",
+        "url": "http://arxiv.org/abs/2411.18583v1",
+        "published": "2024-11-27",
+        "relevance_score": 9,
+        "match_reason": "The paper directly applies retrieval-augmented generation (RAG) with a large language model (GPT-3.5-turbo) to automate literature review generation and evaluates its performance, aligning closely with the research topic of retrieval augmented generation.",
+        "citation_count": 19,
+        "venue": "2024 International Conference on Innovations in Science, Engineering and Technology (ICISET)",
+        "credibility_score": 9,
+        "credibility_reasons": [
+          "Citation velocity: 9.5/year (19 citations over 2 years) -> base score 6",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "CAUTION: citation counts disagree across sources ({'semantic_scholar': 19, 'openalex': 44}) - treat this score as less certain."
+        ],
+        "sources_found": 3,
+        "summary": {
+          "problem": "Manual literature review is increasingly difficult due to the ever-growing number of research articles.",
+          "method": "The study implements and compares three NLP approaches\u2014frequency-based spaCy, a transformer model (Simple T5), and retrieval-augmented generation using GPT-3.5-turbo\u2014to automatically generate literature reviews from PDF inputs, evaluating them with ROUGE metrics.",
+          "dataset": "SciTLDR",
+          "result": "GPT-3.5-turbo achieved the highest ROUGE-1 score of 0.364, outperforming the other methods.",
+          "limitations": "The evaluation is limited to a single dataset (SciTLDR) and ROUGE scores, which may not fully capture review quality or generalize to other domains.",
+          "supporting_quotes": [
+            "The ever-increasing number of research articles provides a huge challenge for manual literature review.",
+            "The effectiveness of several Natural Language Processing (NLP) strategies, such as the frequency-based method (spaCy), the transformer model (Simple T5), and retrieval-augmented generation (RAG) with Large Language Model (GPT-3.5-turbo), is evaluated to meet the primary objective.",
+            "Based on the evaluation, the Large Language Model GPT-3.5-turbo achieved the highest ROUGE-1 score, 0.364."
+          ]
+        }
+      },
+      {
+        "id": "2402.12317v2",
+        "title": "EVOR: Evolving Retrieval for Code Generation",
+        "abstract": "Recently the retrieval-augmented generation (RAG) has been successfully applied in code generation. However, existing pipelines for retrieval-augmented code generation (RACG) employ static knowledge bases with a single source, limiting the adaptation capabilities of Large Language Models (LLMs) to domains they have insufficient knowledge of. In this work, we develop a novel pipeline, EVOR, that employs the synchronous evolution of both queries and diverse knowledge bases. On two realistic settings where the external knowledge is required to solve code generation tasks, we compile four new datasets associated with frequently updated libraries and long-tail programming languages, named EVOR-BENCH. Extensive experiments demonstrate that EVOR achieves two to four times of execution accuracy compared to other methods such as Reflexion (Shinn et al., 2024), DocPrompting (Zhou et al., 2023), etc. We demonstrate that EVOR is flexible and can be easily combined with them to achieve further improvement. Further analysis reveals that EVOR benefits from the synchronous evolution of queries and documents and the diverse information sources in the knowledge base. We hope that our studies will inspire more insights into the design of advanced RACG pipelines in future research. Our model, code, and data are available at https://arks-codegen.github.io.",
+        "url": "http://arxiv.org/abs/2402.12317v2",
+        "published": "2024-02-19",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles retrieval-augmented generation (RAG) by proposing EVOR, a pipeline that evolves queries and diverse knowledge bases to improve code generation, aligning closely with the core concept of RAG.",
+        "citation_count": 70,
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 35.0/year (70 citations over 2 years) -> base score 10",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Existing retrieval-augmented code generation pipelines use static knowledge bases with a single source, limiting LLMs' ability to adapt to domains where they lack sufficient knowledge.",
+          "method": "The authors propose EVOR, a novel pipeline that synchronously evolves both the retrieval queries and a diverse set of knowledge bases, enabling dynamic adaptation. They also compile four new datasets (EVOR-BENCH) covering frequently updated libraries and long-tail programming languages to evaluate the approach.",
+          "dataset": "EVOR-BENCH (four new datasets associated with frequently updated libraries and long-tail programming languages)",
+          "result": "EVOR achieves two to four times higher execution accuracy than prior methods such as Reflexion and DocPrompting.",
+          "limitations": "The evaluation is limited to two realistic settings and the four EVOR-BENCH datasets, which may restrict the generalizability of the findings to other domains or code generation tasks.",
+          "supporting_quotes": [
+            "However, existing pipelines for retrieval-augmented code generation (RACG) employ static knowledge bases with a single source, limiting the adaptation capabilities of Large Language Models (LLMs) to domains they have insufficient knowledge of.",
+            "In this work, we develop a novel pipeline, EVOR, that employs the synchronous evolution of both queries and diverse knowledge bases.",
+            "Extensive experiments demonstrate that EVOR achieves two to four times of execution accuracy compared to other methods such as Reflexion (Shinn et al., 2024), DocPrompting (Zhou et al., 2023), etc."
+          ]
+        }
+      },
+      {
+        "id": "2502.00306v2",
+        "title": "Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation",
+        "abstract": "Retrieval-Augmented Generation (RAG) enables Large Language Models (LLMs) to generate grounded responses by leveraging external knowledge databases without altering model parameters. Although the absence of weight tuning prevents leakage via model parameters, it introduces the risk of inference adversaries exploiting retrieved documents in the model's context. Existing methods for membership inference and data extraction often rely on jailbreaking or carefully crafted unnatural queries, which can be easily detected or thwarted with query rewriting techniques common in RAG systems. In this work, we present Interrogation Attack (IA), a membership inference technique targeting documents in the RAG datastore. By crafting natural-text queries that are answerable only with the target document's presence, our approach demonstrates successful inference with just 30 queries while remaining stealthy; straightforward detectors identify adversarial prompts from existing methods up to ~76x more frequently than those generated by our attack. We observe a 2x improvement in TPR@1%FPR over prior inference attacks across diverse RAG configurations, all while costing less than $0.02 per document inference.",
+        "url": "http://arxiv.org/abs/2502.00306v2",
+        "published": "2025-02-01",
+        "relevance_score": 8,
+        "match_reason": "The paper directly investigates Retrieval-Augmented Generation systems, proposing a stealthy membership inference attack that exploits the retrieved documents used by RAG, thereby focusing on core aspects of RAG architecture and its vulnerabilities.",
+        "citation_count": 58,
+        "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 58.0/year (58 citations over 1 years) -> base score 10",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Retrieval-Augmented Generation (RAG) systems risk inference adversaries exploiting retrieved documents in the model's context despite not tuning model weights.",
+          "method": "The paper introduces Interrogation Attack (IA), a stealthy membership inference technique that crafts natural-text queries answerable only if a target document is present in the RAG datastore, requiring only about 30 queries.",
+          "dataset": "not specified",
+          "result": "The attack achieves a 2\u00d7 improvement in TPR@1%FPR over prior inference attacks across diverse RAG configurations while costing less than $0.02 per document inference.",
+          "limitations": "The evaluation is limited to a specific set of RAG configurations and may not generalize to all retrieval-augmented generation systems.",
+          "supporting_quotes": [
+            "Although the absence of weight tuning prevents leakage via model parameters, it introduces the risk of inference adversaries exploiting retrieved documents in the model's context.",
+            "In this work, we present Interrogation Attack (IA), a membership inference technique targeting documents in the RAG datastore.",
+            "We observe a 2x improvement in TPR@1%FPR over prior inference attacks across diverse RAG configurations, all while costing less than $0.02 per document inference."
+          ]
+        }
+      },
+      {
+        "id": "2504.13684v1",
+        "title": "Intelligent Interaction Strategies for Context-Aware Cognitive Augmentation",
+        "abstract": "Human cognition is constrained by processing limitations, leading to cognitive overload and inefficiencies in knowledge synthesis and decision-making. Large Language Models (LLMs) present an opportunity for cognitive augmentation, but their current reactive nature limits their real-world applicability. This position paper explores the potential of context-aware cognitive augmentation, where LLMs dynamically adapt to users' cognitive states and task environments to provide appropriate support. Through a think-aloud study in an exhibition setting, we examine how individuals interact with multi-modal information and identify key cognitive challenges in structuring, retrieving, and applying knowledge. Our findings highlight the need for AI-driven cognitive support systems that integrate real-time contextual awareness, personalized reasoning assistance, and socially adaptive interactions. We propose a framework for AI augmentation that seamlessly transitions between real-time cognitive support and post-experience knowledge organization, contributing to the design of more effective human-centered AI systems.",
+        "url": "http://arxiv.org/abs/2504.13684v1",
+        "published": "2025-04-18",
+        "relevance_score": 2,
+        "match_reason": "The paper discusses context-aware LLM support and knowledge retrieval for cognitive augmentation, but it does not focus on the retrieval\u2011augmented generation paradigm or methods for integrating retrieved documents into generation.",
+        "citation_count": 0,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "credibility_score": 4,
+        "credibility_reasons": [
+          "Citation velocity: 0.0/year (0 citations over 1 years) -> base score 1",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Human cognition is constrained by processing limitations, leading to cognitive overload and inefficiencies in knowledge synthesis and decision-making, while existing large language models are reactive and thus limited in real-world applicability.",
+          "method": "The authors investigate context-aware cognitive augmentation by conducting a think-aloud study in an exhibition setting, observing how individuals interact with multi-modal information and how LLMs could dynamically adapt to users' cognitive states and task environments.",
+          "dataset": "think-aloud study data collected in an exhibition setting",
+          "result": "Our findings highlight the need for AI-driven cognitive support systems that integrate real-time contextual awareness, personalized reasoning assistance, and socially adaptive interactions.",
+          "limitations": "The study is limited to a single think-aloud experiment in an exhibition context, which may not generalize to broader real-world tasks.",
+          "supporting_quotes": [
+            "Human cognition is constrained by processing limitations, leading to cognitive overload and inefficiencies in knowledge synthesis and decision-making.",
+            "Through a think-aloud study in an exhibition setting, we examine how individuals interact with multi-modal information and identify key cognitive challenges in structuring, retrieving, and applying knowledge.",
+            "Our findings highlight the need for AI-driven cognitive support systems that integrate real-time contextual awareness, personalized reasoning assistance, and socially adaptive interactions."
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "saved_on": "2026-12-30",
+  "result": {
+    "exact_paper": null,
+    "similar_papers": [
+      {
+        "id": "2607.11341v1",
+        "title": "The In-Car Sign Language Corpus (ICSL): A Multi-Modal Resource for Constrained-Space Sign Language Recognition",
+        "abstract": "This paper addresses the challenges of using sign language within shared mobility services, such as taxis, carpools, or ride-sharing platforms. The use of sign language recognition (SLR) in real-world, confined environments, specifically vehicle interiors remains largely unexplored. To motivate research in this area, we present the In-Car Sign Language (ICSL) dataset for Brazilian Sign Language (Libras), with the long-term goal of improving public transport accessibility for the Deaf and Hard-of-Hearing community. The dataset consists of: (1) high-precision laboratory motion capture (MoCap) data to establish an idealized linguistic baseline and (2) real-world multi-modal in-car recordings captured using a 2D camera and 3D Time-of-Flight sensors. The dataset provides a basis for comparative analyses between synthesized signing avatar animations and recorded real signing interpreter videos, which enable future research into robust \"in-the-wild\" SLR models and domain adaptation. We describe in detail the use cases, the setup, the data collection protocol, and the metadata structure of the corpus. In total, we recorded a multimodal dataset exceeding 1.5 million frames, comprising the synchronized multimodal streams described above featuring Libras users across various in-car scenarios. The corpus is provided with gloss annotation of lexical signs and non-lexical sign language elements specially designed to support the training and evaluation of deep neural networks for constrained space recognition. In-vehicle signing offers a technically significant example of a constrained, occluded, and non-frontal environment. While recognizing the diverse communication strategies already employed by the Deaf community, identifying automotive-specific limitations provides a useful stepping stone for research into enhancing in-car accessibility and passenger quality of life.",
+        "url": "http://arxiv.org/abs/2607.11341v1",
+        "published": "2026-07-13",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles sign language recognition by introducing a multimodal in-car dataset and discussing models for robust SLR in constrained, occluded vehicle interiors, aligning closely with the research topic.",
+        "citation_count": 0,
+        "venue": "sign-lang@LREC",
+        "credibility_score": 4,
+        "credibility_reasons": [
+          "Citation velocity: 0.0/year (0 citations over 1 years) -> base score 1",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 3/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 3,
+        "summary": {
+          "problem": "The use of sign language recognition (SLR) in real-world, confined environments, specifically vehicle interiors remains largely unexplored.",
+          "method": "We introduce the In-Car Sign Language (ICSL) dataset, which combines high\u2011precision laboratory motion capture data with real\u2011world multi\u2011modal in\u2011car recordings (2D camera and 3D Time\u2011of\u2011Flight sensors) and provides gloss annotations to train and evaluate deep neural networks for constrained\u2011space sign language recognition.",
+          "dataset": "In\u2011Car Sign Language (ICSL) dataset for Brazilian Sign Language (Libras), containing high\u2011precision MoCap data and synchronized 2D/3D recordings totaling over 1.5\u202fmillion frames.",
+          "result": "The corpus offers a multimodal resource exceeding 1.5\u202fmillion frames with detailed gloss annotation, enabling comparative analyses between synthesized avatar animations and real signing videos and supporting the development of robust \"in\u2011the\u2011wild\" SLR models and domain adaptation.",
+          "limitations": "The dataset focuses on Brazilian Sign Language in vehicle interiors, which may limit generalization to other sign languages or broader environments, and acknowledges automotive\u2011specific occlusion and non\u2011frontal challenges.",
+          "supporting_quotes": [
+            "The use of sign language recognition (SLR) in real-world, confined environments, specifically vehicle interiors remains largely unexplored.",
+            "We present the In-Car Sign Language (ICSL) dataset for Brazilian Sign Language (Libras), with the long-term goal of improving public transport accessibility for the Deaf and Hard-of-Hearing community.",
+            "In total, we recorded a multimodal dataset exceeding 1.5 million frames, comprising the synchronized multimodal streams described above featuring Libras users across various in-car scenarios."
+          ]
+        }
+      },
+      {
+        "id": "2412.11553v2",
+        "title": "Training Strategies for Isolated Sign Language Recognition",
+        "abstract": "Accurate recognition and interpretation of sign language are crucial for enhancing communication accessibility for deaf and hard of hearing individuals. However, current approaches of Isolated Sign Language Recognition (ISLR) often face challenges such as low data quality and variability in gesturing speed. This paper introduces a comprehensive model training pipeline for ISLR designed to accommodate the distinctive characteristics and constraints of the Sign Language (SL) domain. The constructed pipeline incorporates carefully selected image and video augmentations to tackle the challenges of low data quality and varying sign speeds. Including an additional regression head combined with IoU-balanced classification loss enhances the model's awareness of the gesture and simplifies capturing temporal information. Extensive experiments demonstrate that the developed training pipeline easily adapts to different datasets and architectures. Additionally, the ablation study shows that each proposed component expands the potential to consider ISLR task specifics. The presented strategies enhance recognition performance across various ISLR benchmarks and achieve state-of-the-art results on the WLASL and Slovo datasets.",
+        "url": "http://arxiv.org/abs/2412.11553v2",
+        "published": "2024-12-16",
+        "relevance_score": 9,
+        "match_reason": "The paper directly addresses isolated sign language recognition, proposing training pipelines, augmentations, and loss functions to improve recognition accuracy on SL datasets, which aligns closely with the broader topic of sign language recognition.",
+        "citation_count": 13,
+        "venue": "Journal of WSCG",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 13.0/year (13 citations over 1 years) -> base score 8",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet"
+        ],
+        "sources_found": 1,
+        "summary": {
+          "problem": "Current approaches to Isolated Sign Language Recognition (ISLR) often face challenges such as low data quality and variability in gesturing speed.",
+          "method": "The paper proposes a comprehensive training pipeline that uses carefully selected image and video augmentations, along with an additional regression head and IoU-balanced classification loss, to better handle data quality issues and capture temporal information. This pipeline is designed to be adaptable to different datasets and model architectures.",
+          "dataset": "WLASL and Slovo",
+          "result": "The proposed strategies improve recognition performance across ISLR benchmarks and achieve state-of-the-art results on the WLASL and Slovo datasets.",
+          "limitations": "The evaluation is limited to isolated sign language datasets and may not directly generalize to continuous sign language recognition or other visual domains.",
+          "supporting_quotes": [
+            "However, current approaches of Isolated Sign Language Recognition (ISLR) often face challenges such as low data quality and variability in gesturing speed.",
+            "The constructed pipeline incorporates carefully selected image and video augmentations to tackle the challenges of low data quality and varying sign speeds.",
+            "The presented strategies enhance recognition performance across various ISLR benchmarks and achieve state-of-the-art results on the WLASL and Slovo datasets."
+          ]
+        }
+      },
+      {
+        "id": "2502.02196v1",
+        "title": "Exploiting Ensemble Learning for Cross-View Isolated Sign Language Recognition",
+        "abstract": "In this paper, we present our solution to the Cross-View Isolated Sign Language Recognition (CV-ISLR) challenge held at WWW 2025. CV-ISLR addresses a critical issue in traditional Isolated Sign Language Recognition (ISLR), where existing datasets predominantly capture sign language videos from a frontal perspective, while real-world camera angles often vary. To accurately recognize sign language from different viewpoints, models must be capable of understanding gestures from multiple angles, making cross-view recognition challenging. To address this, we explore the advantages of ensemble learning, which enhances model robustness and generalization across diverse views. Our approach, built on a multi-dimensional Video Swin Transformer model, leverages this ensemble strategy to achieve competitive performance. Finally, our solution ranked 3rd in both the RGB-based ISLR and RGB-D-based ISLR tracks, demonstrating the effectiveness in handling the challenges of cross-view recognition. The code is available at: https://github.com/Jiafei127/CV_ISLR_WWW2025.",
+        "url": "http://arxiv.org/abs/2502.02196v1",
+        "published": "2025-02-04",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles sign language recognition by focusing on isolated sign language recognition across multiple camera viewpoints, using ensemble learning and a Video Swin Transformer to improve robustness, which aligns closely with the research topic.",
+        "citation_count": 29,
+        "venue": "International World Wide Web Conference (WWW)",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 29.0/year (29 citations over 1 years) -> base score 10",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "The paper addresses the difficulty of recognizing isolated sign language from diverse camera viewpoints, since existing datasets mainly capture frontal views.",
+          "method": "The authors employ ensemble learning combined with a multi-dimensional Video Swin Transformer model to improve robustness and generalization across multiple viewing angles.",
+          "dataset": "not specified",
+          "result": "Their solution achieved 3rd place in both the RGB-based and RGB-D-based ISLR tracks of the CV-ISLR challenge.",
+          "limitations": "The approach is evaluated only on the CV-ISLR challenge data, so its generalizability to other sign language datasets and its computational overhead are uncertain.",
+          "supporting_quotes": [
+            "CV-ISLR addresses a critical issue in traditional Isolated Sign Language Recognition (ISLR), where existing datasets predominantly capture sign language videos from a frontal perspective, while real-world camera angles often vary.",
+            "To address this, we explore the advantages of ensemble learning, which enhances model robustness and generalization across diverse views.",
+            "Finally, our solution ranked 3rd in both the RGB-based ISLR and RGB-D-based ISLR tracks, demonstrating the effectiveness in handling the challenges of cross-view recognition."
+          ]
+        }
+      },
+      {
+        "id": "2408.08544v1",
+        "title": "Scaling up Multimodal Pre-training for Sign Language Understanding",
+        "abstract": "Sign language serves as the primary meaning of communication for the deaf-mute community. Different from spoken language, it commonly conveys information by the collaboration of manual features, i.e., hand gestures and body movements, and non-manual features, i.e., facial expressions and mouth cues. To facilitate communication between the deaf-mute and hearing people, a series of sign language understanding (SLU) tasks have been studied in recent years, including isolated/continuous sign language recognition (ISLR/CSLR), gloss-free sign language translation (GF-SLT) and sign language retrieval (SL-RT). Sign language recognition and translation aims to understand the semantic meaning conveyed by sign languages from gloss-level and sentence-level, respectively. In contrast, SL-RT focuses on retrieving sign videos or corresponding texts from a closed-set under the query-by-example search paradigm. These tasks investigate sign language topics from diverse perspectives and raise challenges in learning effective representation of sign language videos. To advance the development of sign language understanding, exploring a generalized model that is applicable across various SLU tasks is a profound research direction.",
+        "url": "http://arxiv.org/abs/2408.08544v1",
+        "published": "2024-08-16",
+        "relevance_score": 9,
+        "match_reason": "The paper explicitly addresses sign language recognition (both isolated and continuous) as part of a broader multimodal pre\u2011training framework for sign language understanding, directly aligning with the research topic.",
+        "citation_count": 40,
+        "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 20.0/year (40 citations over 2 years) -> base score 10",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 3/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 3,
+        "summary": {
+          "problem": "Sign language understanding tasks face challenges in learning effective representations of multimodal sign videos, which hampers communication between deaf-mute and hearing people.",
+          "method": "The paper proposes scaling up multimodal pre-training to develop a generalized model that can be applied across diverse sign language understanding tasks such as recognition, translation, and retrieval.",
+          "dataset": "not specified",
+          "result": "The authors identify the exploration of a generalized, task-agnostic model as a crucial direction for advancing sign language understanding.",
+          "limitations": "The abstract does not provide empirical results or details about datasets and evaluation, limiting insight into the model's practical performance.",
+          "supporting_quotes": [
+            "Sign language serves as the primary meaning of communication for the deaf-mute community.",
+            "These tasks investigate sign language topics from diverse perspectives and raise challenges in learning effective representation of sign language videos.",
+            "To advance the development of sign language understanding, exploring a generalized model that is applicable across various SLU tasks is a profound research direction."
+          ]
+        }
+      },
+      {
+        "id": "2507.19840v1",
+        "title": "AutoSign: Direct Pose-to-Text Translation for Continuous Sign Language Recognition",
+        "abstract": "Continuously recognizing sign gestures and converting them to glosses plays a key role in bridging the gap between the hearing and hearing-impaired communities. This involves recognizing and interpreting the hands, face, and body gestures of the signer, which pose a challenge as it involves a combination of all these features. Continuous Sign Language Recognition (CSLR) methods rely on multi-stage pipelines that first extract visual features, then align variable-length sequences with target glosses using CTC or HMM-based approaches. However, these alignment-based methods suffer from error propagation across stages, overfitting, and struggle with vocabulary scalability due to the intermediate gloss representation bottleneck. To address these limitations, we propose AutoSign, an autoregressive decoder-only transformer that directly translates pose sequences to natural language text, bypassing traditional alignment mechanisms entirely. The use of this decoder-only approach allows the model to directly map between the features and the glosses without the need for CTC loss while also directly learning the textual dependencies in the glosses. Our approach incorporates a temporal compression module using 1D CNNs to efficiently process pose sequences, followed by AraGPT2, a pre-trained Arabic decoder, to generate text (glosses). Through comprehensive ablation studies, we demonstrate that hand and body gestures provide the most discriminative features for signer-independent CSLR. By eliminating the multi-stage pipeline, AutoSign achieves substantial improvements on the Isharah-1000 dataset, achieving an improvement of up to 6.1\\% in WER score compared to the best existing method.",
+        "url": "http://arxiv.org/abs/2507.19840v1",
+        "published": "2025-07-26",
+        "relevance_score": 9,
+        "match_reason": "The paper directly tackles continuous sign language recognition by translating pose sequences of hands, face, and body into gloss text, using a transformer decoder, which aligns closely with the research topic of sign language recognition.",
+        "citation_count": 12,
+        "venue": "IEEE International Conference on Computer Vision Workshops",
+        "credibility_score": 10,
+        "credibility_reasons": [
+          "Citation velocity: 12.0/year (12 citations over 1 years) -> base score 8",
+          "Recency bonus (+2, capped at 10): published within the last 2 years, citations haven't caught up yet",
+          "Formal publication bonus (+1): has a registered DOI (Crossref), indicating formal journal/conference publication rather than preprint-only",
+          "Confirmed by 2/3 sources - citation count is cross-verified."
+        ],
+        "sources_found": 2,
+        "summary": {
+          "problem": "Continuously recognizing sign gestures and converting them to glosses is challenging because it requires interpreting hands, face, and body gestures together.",
+          "method": "The paper proposes AutoSign, an autoregressive decoder-only transformer that directly translates pose sequences to natural language text, using a temporal compression module of 1D CNNs followed by the pre\u2011trained Arabic decoder AraGPT2, thereby eliminating the need for alignment mechanisms such as CTC or HMM.",
+          "dataset": "Isharah-1000",
+          "result": "AutoSign improves performance on the Isharah-1000 dataset, achieving up to a 6.1% reduction in word error rate compared to the best existing method.",
+          "limitations": "The evaluation is limited to the Isharah-1000 dataset, so the approach\u2019s generalizability to other sign languages or datasets remains uncertain.",
+          "supporting_quotes": [
+            "Continuously recognizing sign gestures and converting them to glosses plays a key role in bridging the gap between the hearing and hearing-impaired communities.",
+            "To address these limitations, we propose AutoSign, an autoregressive decoder-only transformer that directly translates pose sequences to natural language text, bypassing traditional alignment mechanisms entirely.",
+            "By eliminating the multi-stage pipeline, AutoSign achieves substantial improvements on the Isharah-1000 dataset, achieving an improvement of up to 6.1% in WER score compared to the best existing method."
+          ]
+        }
+      }
+    ]
+  }
+}
